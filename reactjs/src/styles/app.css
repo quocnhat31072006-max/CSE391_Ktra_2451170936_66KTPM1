@@ -1,0 +1,38 @@
+/* src/styles/app.css */
+body {
+  background-color: #f0f4f8;
+  font-family: "Segoe UI", sans-serif;
+}
+.banner {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  border-radius: 12px;
+  color: white;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.card-custom {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+  padding: 20px;
+  height: 100%;
+}
+.badge-instock {
+  background-color: #d1fae5;
+  color: #065f46;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+.badge-outstock {
+  background-color: #fee2e2;
+  color: #991b1b;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+.table th {
+  font-size: 0.8rem;
+  color: #6b7280;
+  text-transform: uppercase;
+}
